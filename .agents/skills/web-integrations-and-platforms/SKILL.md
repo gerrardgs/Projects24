@@ -49,6 +49,8 @@ Every integration starts with [04-dependencies](../../rules/04-dependencies.md) 
 - Crawling and indexing problems, content that matches a search, AI answers, languages, and moving a site without losing traffic: [references/seo.md](references/seo.md).
 - Documentation sites may also publish an [`llms.txt`](https://llmstxt.org/): a community proposal, not a standard, for a Markdown index that points language models to the key pages. It complements, never replaces, accessible HTML and a sitemap.
 
+Sign-in: [references/authentication.md](references/authentication.md) compares sessions, tokens, "sign in with ..." and passkeys, with the mistakes to test for.
+
 Hosted services that often back these features (Clerk for sign-in, UploadThing for uploads, PostHog for analytics, Upstash for cache, Better Stack for monitoring) have integration notes in [references/services.md](references/services.md).
 
 ## 7. Third-party scripts, embeds and consent

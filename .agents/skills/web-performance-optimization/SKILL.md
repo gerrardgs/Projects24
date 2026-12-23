@@ -30,7 +30,7 @@ Targets and rules are in [12-web-performance](../../rules/12-web-performance.md)
 - **Fonts**: system stack or few self-hosted WOFF2 files; subset; `font-display: swap`; preload the critical one; metric-matched fallbacks.
 - **JavaScript**: propose removing unused dependencies, with approval (`knip`, bundle analysers such as `vite-bundle-visualizer` or `@next/bundle-analyzer`); code-split by route; lazy-load below-the-fold and interaction-only components; prefer server rendering and islands; defer third-party scripts or load them after interaction.
 - **CSS**: propose removing unused CSS, with approval; avoid large `@import` chains; inline critical CSS only when it measurably helps.
-- **Network**: HTTP/2 or HTTP/3, Brotli, CDN, long immutable cache for hashed files, `preconnect` to critical origins, `103 Early Hints` where the host supports it.
+- **Network**: HTTP/2 or HTTP/3, Brotli, CDN, long immutable cache for hashed files ([HTTP caching](references/http-caching.md)), `preconnect` to critical origins, `103 Early Hints` where the host supports it.
 - **Navigation**: prefetch or prerender likely next pages (Speculation Rules API in Chromium browsers, framework link prefetching); back/forward cache eligibility (avoid `unload` handlers, check in DevTools Application panel).
 
 ## 4. Prevent regressions

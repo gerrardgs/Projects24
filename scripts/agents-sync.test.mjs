@@ -5,6 +5,7 @@ import { test } from "node:test";
 import {
   countProblems,
   indexProblems,
+  orphanReferences,
   parseFrontmatter,
   ruleFrontmatterProblems,
   skillFrontmatterProblems,
@@ -148,4 +149,15 @@ test("countProblems: README counts must match the real number of skills and rule
     'states "2 modular skills" but there are 3 skills',
   ]);
   assert.deepEqual(countProblems("no counts here", { skills: 3, rules: 1 }), []);
+});
+
+test("orphanReferences: a reference must be linked or named by another skill document", () => {
+  const documents = new Map([
+    [".agents/skills/a/SKILL.md", "[one](references/one.md) `references/named.md` [two](../b/references/two.md#part)"],
+    [".agents/skills/a/references/one.md", ""],
+    [".agents/skills/a/references/named.md", ""],
+    [".agents/skills/a/references/lost.md", "[myself](lost.md) and `references/lost.md`"],
+    [".agents/skills/b/references/two.md", ""],
+  ]);
+  assert.deepEqual(orphanReferences(documents), [".agents/skills/a/references/lost.md"]);
 });

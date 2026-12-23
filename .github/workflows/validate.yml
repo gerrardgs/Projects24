@@ -82,7 +82,7 @@ jobs:
           PYTHONDONTWRITEBYTECODE: "1"
         run: python -m unittest discover -s .agents/skills/ui-ux-pro-max/scripts/tests -p "test_*.py"
       - name: Plan checker, design evidence, design identity and design study checker tests
-        run: node --test ".agents/skills/improve-plans/assets/*.test.mjs" ".agents/skills/human-design-nature/assets/*.test.mjs" ".agents/skills/project-design-identity/assets/*.test.mjs" ".agents/skills/design-study/assets/*.test.mjs"
+        run: node --test ".agents/skills/improve-plans/assets/*.test.mjs" ".agents/skills/learning-coach/assets/broken-page/*.test.mjs" ".agents/skills/human-design-nature/assets/*.test.mjs" ".agents/skills/project-design-identity/assets/*.test.mjs" ".agents/skills/design-study/assets/*.test.mjs"
       - name: Evidence register is well formed; the example identities are distinct, cite real evidence and match the example study ledger
         run: |
           node .agents/skills/human-design-nature/assets/check-evidence.mjs

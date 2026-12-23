@@ -2,6 +2,20 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.25.1: connecting the guides, courses and project ideas (2026-12-23)
+
+The previous release added guides and the `learning-coach` skill, but not every file was connected.
+
+### Fixed
+
+- `git-recovery.md`, `http-caching.md` and `authentication.md` are linked from `change-existing-code`, `web-performance-optimization` and `web-integrations-and-platforms`.
+- The operational manual and the learning paths now lead to `learning-coach`, its course outlines, project ideas and checked exercises.
+- The exercise checker tests now run in CI.
+
+### Added
+
+- **Validator**: `orphanReferences` fails when no other skill document links or names a reference file, so a guide that no agent can find is caught.
+
 ## 1.25.0: search visibility, usability severity and learning paths (2026-12-23)
 
 The repository owner asked to fill the gaps that the public roadmaps on [roadmap.sh](https://roadmap.sh/) reveal. Its [licence](https://github.com/kamranahmedse/developer-roadmap) and Terms allow personal use and sharing the link, not republishing the content, so the method was observe, imitate, modify: its topic titles were compared with our own text to find what was missing, and every new page was then written from primary sources (official documentation, RFCs, OWASP, NIST and the original papers), read on 2026-12-23. No sentence, topic list, course, guide or project idea was copied.

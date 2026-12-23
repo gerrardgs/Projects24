@@ -12,7 +12,9 @@ The paths, order and projects below are our own. For a second opinion on coverag
 4. Finish only when the "Proof" is true, checked with a real person or a real device, not only by eye.
 5. To learn from work you admire, use [design-study](../.agents/skills/design-study/SKILL.md): observe, imitate the technique, modify, and credit.
 
-When an agent is the coach: ask for the learner's own attempt, give one or two observations and a question instead of a finished design, and separate rules with evidence from taste.
+**Material to practise with**: [course outlines](../.agents/skills/learning-coach/references/course-outlines.md), [project ideas](../.agents/skills/learning-coach/references/project-ideas.md), a [broken page to repair](../.agents/skills/learning-coach/assets/broken-page/README.md) that checks your work, and [portfolio and interviews](../.agents/skills/learning-coach/references/portfolio-and-interviews.md).
+
+When an agent is the coach: ask for the learner's own attempt, give one or two observations and a question instead of a finished design, and separate rules with evidence from taste. The full method is the [learning-coach](../.agents/skills/learning-coach/SKILL.md) skill.
 
 ## Roles
 
