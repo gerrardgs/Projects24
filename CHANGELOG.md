@@ -2,6 +2,29 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.25.0: search visibility, usability severity and learning paths (2026-12-23)
+
+The repository owner asked to fill the gaps that the public roadmaps on [roadmap.sh](https://roadmap.sh/) reveal. Its [licence](https://github.com/kamranahmedse/developer-roadmap) and Terms allow personal use and sharing the link, not republishing the content, so the method was observe, imitate, modify: its topic titles were compared with our own text to find what was missing, and every new page was then written from primary sources (official documentation, RFCs, OWASP, NIST and the original papers), read on 2026-12-23. No sentence, topic list, course, guide or project idea was copied.
+
+### Added
+
+- **`seo.md`** and **`authentication.md`** in `web-integrations-and-platforms`: diagnosing search visibility in order (found, crawled, rendered, indexed, useful), index control, content by intent, AI answers, languages, moving a site, measuring, and choosing sessions, tokens, OAuth and passkeys.
+- **`http-caching.md`** in `web-performance-optimization` and **`git-recovery.md`** in `change-existing-code`.
+- **Skill `learning-coach`**: study plans, short courses, project ideas, portfolio and interview prep, and graded accessibility/HTML exercises (`assets/broken-page/check.test.mjs`, 10 tests).
+- **Usability severity ratings** in the UX research methods, with honest reporting of small samples.
+- **[Learning paths](docs/LEARNING-PATHS.md)**: design and front-end roles with an order, official sources and a project that proves the skill. Engineering, data and AI paths are in Projects 23.
+- **Validator**: `countProblems` fails when the README states a wrong number of skills or rules.
+
+### Fixed
+
+- `coderabbitai/antigravity-plugin` can no longer be reached on GitHub. The credit stays; the dead link was removed.
+- The README badges and one sentence still said 37 skills and 16 rules. There are 51 skills and 21 rules.
+- Two links to a roadmap.sh subpage now lead to its home page, as its Terms ask.
+
+### Not included
+
+- New pages on UX, product design, design systems, React or front-end basics: the comparison showed that existing skills already cover them.
+
 ## 1.24.0: motion, mobile, UX laws, connectors and services (2026-11-05)
 
 The repository owner asked to add a further list of skills, connectors, services and design references (Apple Look and Apple Motion, UX laws, Perplexity, Firecrawl, PostHog, Composio, Graphify, Strix, Clerk, UploadThing, Upstash, Better Stack, GSAP, Lenis, React Bits and others), each to be relevant, accountable and audited. Every source was read as data in its own repository or documentation on 2026-11-05, its licence checked, and nothing was installed, run or registered. Versions were looked up in the npm and PyPI registries and cross-checked against the text. Where a page could not be read (Apple's JavaScript-rendered guidelines) no claim is made from it.

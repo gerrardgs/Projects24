@@ -67,4 +67,4 @@ Mobile and desktop with web skills: React Native ([reactnative.dev](https://reac
 
 ## Learning resources
 
-[MDN Learn web development](https://developer.mozilla.org/en-US/docs/Learn_web_development), [web.dev Learn](https://web.dev/learn), [javascript.info](https://javascript.info/), [Frontend Masters](https://frontendmasters.com/), [Patterns.dev](https://www.patterns.dev/), [The Odin Project](https://www.theodinproject.com/), [freeCodeCamp](https://www.freecodecamp.org/), [State of JS](https://stateofjs.com/), [State of CSS](https://stateofcss.com/), [roadmap.sh frontend](https://roadmap.sh/frontend).
+[MDN Learn web development](https://developer.mozilla.org/en-US/docs/Learn_web_development), [web.dev Learn](https://web.dev/learn), [javascript.info](https://javascript.info/), [Frontend Masters](https://frontendmasters.com/), [Patterns.dev](https://www.patterns.dev/), [The Odin Project](https://www.theodinproject.com/), [freeCodeCamp](https://www.freecodecamp.org/), [State of JS](https://stateofjs.com/), [State of CSS](https://stateofcss.com/), [roadmap.sh](https://roadmap.sh/).

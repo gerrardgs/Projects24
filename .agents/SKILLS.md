@@ -51,6 +51,7 @@ Every skill in this specification, with when to use it. Tools that support Agent
 | Secure | [reverse-engineering](skills/reverse-engineering/SKILL.md) | Release-build audits of your own bundles and apps; authorized artifact analysis; REA |
 | Secure | [security-vulnerability-audit](skills/security-vulnerability-audit/SKILL.md) | Security review or audit: safe local evidence, verified findings, impact-based severity |
 | Document | [project-documentation](skills/project-documentation/SKILL.md) | Creating or updating docs/: PRD, glossary, architecture, tech stack, design, accessibility, performance, API, database, schema, security, privacy, testing, deployment and more |
+| Learn | [learning-coach](skills/learning-coach/SKILL.md) | Study plans, short courses, graded broken-page exercises, project ideas, hint-based review, portfolio and interview prep |
 | Automate | [ci-cd-pipeline](skills/ci-cd-pipeline/SKILL.md) | CI workflows, release automation, Dependabot |
 | Ship | [frontend-deployment](skills/frontend-deployment/SKILL.md) | Static and server hosting, environment variables, security headers, caching, domains, previews, monitoring |
 | Ship | [deploy-and-release](skills/deploy-and-release/SKILL.md) | Containers, configuration, migrations, rollout, monitoring, rollback |

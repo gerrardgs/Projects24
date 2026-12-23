@@ -34,6 +34,20 @@ Links checked on 2026-10-15. Prefer the primary sources listed here over summari
 | Research with disabled people | [W3C WAI: Involving users in evaluating accessibility](https://www.w3.org/WAI/test-evaluate/involving-users/) |
 | Research ops and ethics | [ResearchOps Community](https://researchops.community/) |
 
+## Rating what a usability test found
+
+Rate each problem by how **often** it happens, how hard it is to **overcome**, and whether it **keeps** bothering people after the first time ([NN/g: severity ratings](https://www.nngroup.com/articles/how-to-rate-the-severity-of-usability-problems/), read 2026-12-23).
+
+| Rating | Meaning | Action |
+| :--- | :--- | :--- |
+| 4 | People cannot finish the task, or are harmed | Fix before release |
+| 3 | Major: most people struggle or lose time | Fix next |
+| 2 | Minor: an annoyance with an easy way around | Schedule |
+| 1 | Cosmetic | Fix when nearby |
+| 0 | Not a usability problem | Record why |
+
+Let three people rate separately, then compare. Report "4 of 5 participants", not "80 percent of users": about five people per round finds problems, it does not measure how common they are.
+
 ## Tools (verify current plans and data-processing terms before use)
 
 | Need | Examples |

@@ -358,7 +358,7 @@ Use AI tools within the rules of this spec: verify output, check licences and te
 | [Josh W. Comeau](https://www.joshwcomeau.com/), [Ahmad Shadeed](https://ishadeed.com/), [Kevin Powell](https://www.kevinpowell.co/), [Una Kravets](https://una.im/), [Jen Simmons](https://jensimmons.com/), [Rachel Andrew](https://rachelandrew.co.uk/), [Piccalilli](https://piccalil.li/), [Bramus](https://www.bram.us/) | Expert writers |
 | [HTML validator (W3C Nu)](https://validator.w3.org/nu/) and [html-validate](https://html-validate.org/) | Validation |
 | [Patterns.dev](https://www.patterns.dev/) | Design and rendering patterns |
-| [roadmap.sh frontend](https://roadmap.sh/frontend) | Learning roadmap |
+| [roadmap.sh](https://roadmap.sh/) | Learning roadmaps. Link only: its licence allows personal use and sharing the link, not republishing its content |
 
 ## 15. Frameworks and build tools
 
@@ -444,7 +444,7 @@ Versions and official docs: [framework-frontend-engineering references](../.agen
 
 | Source | What |
 | :--- | :--- |
-| [Google Search Central: SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) | Search basics |
+| [Google Search Central: SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) | Search basics; our working guide is [seo](../.agents/skills/web-integrations-and-platforms/references/seo.md) |
 | [Schema.org](https://schema.org/) and [Rich Results Test](https://search.google.com/test/rich-results) | Structured data |
 | [Open Graph protocol](https://ogp.me/) | Share previews |
 | [MDN: Progressive web apps](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps) | PWA guide |

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borrow a tool - Kampung Tool Library</title>
+<style>
+:root { --bg: #ffffff; --text: #333333; --accent: #ffd54a; --on-accent: #1f1f1f; }
+body { background: var(--bg); color: var(--text); font: 1rem/1.5 system-ui, sans-serif; margin: 24px; }
+button { background: var(--accent); color: var(--on-accent); font: inherit; border: 0; padding: 12px 20px; }
+:focus-visible { outline: 3px solid #1f1f1f; outline-offset: 2px; }
+label, input { display: block; margin-block-end: 8px; font: inherit; }
+.hero { animation: float 2s infinite; }
+@keyframes float { 50% { transform: translateY(-12px); } }
+@media (prefers-reduced-motion: reduce) { .hero { animation: none; } }
+</style>
+</head>
+<body>
+<header>Kampung Tool Library</header>
+<main>
+<h1>Borrow a tool today</h1>
+<h2>How it works</h2>
+<img class="hero" src="drill.svg" alt="" width="320" height="200">
+<p>We lend drills, ladders and more to neighbours. Please read the <a href="rules.html">borrowing rules</a>.</p>
+<form action="/requests" method="post">
+<label for="name">Name</label>
+<input id="name" name="name" type="text" autocomplete="name" required>
+<label for="phone">Phone</label>
+<input id="phone" name="phone" type="tel" autocomplete="tel" required>
+<button type="submit">Send request</button>
+</form>
+</main>
+</body>
+</html>

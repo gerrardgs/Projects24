@@ -3,8 +3,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Format: Agent Skills](https://img.shields.io/badge/Format-Agent%20Skills-blue.svg)](https://agentskills.io/specification)
 [![Validate](https://github.com/gerrardgs/Projects24/actions/workflows/validate.yml/badge.svg)](https://github.com/gerrardgs/Projects24/actions/workflows/validate.yml)
-[![Skills: 37](https://img.shields.io/badge/Skills-37%20Verified-success.svg)](.agents/skills/)
-[![Rules: 16](https://img.shields.io/badge/Rules-16%20Core-blueviolet.svg)](.agents/rules/)
+[![Skills: 51](https://img.shields.io/badge/Skills-51%20Verified-success.svg)](.agents/skills/)
+[![Rules: 21](https://img.shields.io/badge/Rules-21%20Core-blueviolet.svg)](.agents/rules/)
 [![Design References: 470+](https://img.shields.io/badge/Design%20References-470%2B%20Curated-indigo.svg)](docs/DESIGN-REFERENCES.md)
 [![Accessibility: WCAG 2.2 AA](https://img.shields.io/badge/A11y-WCAG%202.2%20AA-brightgreen.svg)](.agents/rules/10-accessibility.md)
 [![Design Tokens: DTCG 2025.10](https://img.shields.io/badge/Design%20Tokens-DTCG%202025.10-orange.svg)](.agents/skills/design-system-and-tokens/SKILL.md)
@@ -41,7 +41,7 @@ Most AI coding assistants struggle with visual design and front-end engineering:
 3. **Interactive Completeness & Micro-Interactions**:
    Static design mockups only show the happy path. Projects 24 forces AI agents to design and implement every user interface state (default, hover, focus-visible, active, disabled, loading, skeleton, error, and empty), responsive viewports across mobile/tablet/desktop, purposeful micro-interactions (View Transitions, scroll-driven animations as progressive enhancement, GSAP/Motion, reduced-motion preferences), and Core Web Vitals performance budgets (LCP ≤ 2.5s, INP ≤ 200ms, CLS ≤ 0.1).
 4. **Complete Design-to-Code Lifecycle Mastery**:
-   37 modular skills and 16 normative rules that cover every phase: from UX research, wireframing, high-fidelity UI design, digital graphic assets (SVG, vector, social, print prep), and photo, video, colour grading and motion graphics production, to design-to-code handoff, modern framework engineering, mobile platforms, automated visual QA, and production release inherited from Projects 23.
+   51 modular skills and 21 normative rules that cover every phase: from UX research, wireframing, high-fidelity UI design, digital graphic assets (SVG, vector, social, print prep), and photo, video, colour grading and motion graphics production, to design-to-code handoff, modern framework engineering, mobile platforms, automated visual QA, and production release inherited from Projects 23.
 
 ---
 
@@ -59,11 +59,11 @@ Projects 24 Architecture: Digital Design & Front-End Engineering
        v (links to)                                      v (links to)
   +-----------------------------------+             +-----------------------------------+
   | Rules (.agents/rules/)            |             | Skills (.agents/skills/)          |
-  | 21 normative rules:               |             | 50 on-demand step-by-step guides: |
+  | 21 normative rules:               |             | 51 on-demand step-by-step guides: |
   | - 7 Always-On (core, clean code,  |             | - 17 Digital Design & UI/UX Skills|
   |   verification, security, design  |             | - 4 Photo, Video, Colour & Motion |
   |   principles, a11y, clean exec.)  |             | - 12 Front-End & Mobile Skills    |
-  | - 14 On-Demand (dependencies,     |             | - 17 Software Lifecycle Skills    |
+  | - 14 On-Demand (dependencies,     |             | - 18 Software Lifecycle Skills    |
   |   errors, testing, git workflow,  |             | + 8 Verified runnable templates   |
   |   front-end code, web perf,       |             |   + CI, Lighthouse, deploy configs|
   |   assets/licensing, UX writing,   |             |                                   |
@@ -87,7 +87,7 @@ Projects 24 Architecture: Digital Design & Front-End Engineering
 | :--- | :--- | :--- | :--- |
 | **Core** | [`AGENTS.md`](AGENTS.md) | Always | Priorities, non-negotiables, design-to-code workflow, rules index and a pointer to the skills index ([`.agents/SKILLS.md`](.agents/SKILLS.md)), operating conditions, definition of done (about 143 lines) |
 | **Rules** | [`.agents/rules/`](.agents/rules/) | Always (7) or when relevant (14) | Core principles, clean code, verification, security, **design principles, accessibility (WCAG 2.2 AA), clean execution**, dependencies, error handling, testing, Git workflow, **front-end code, web performance, visual assets & licensing, UX writing & ethics, project documentation**, text hygiene and provenance, agentic delivery and AI review, reverse engineering, secret scanning, design intelligence and sourced UI |
-| **Skills** | [`.agents/skills/`](.agents/skills/) | When task matches | 50 step-by-step procedures (17 digital design & UI/UX, 4 photo, video, colour & motion, 12 front-end & mobile, 17 software lifecycle) with tested templates and references |
+| **Skills** | [`.agents/skills/`](.agents/skills/) | When task matches | 51 step-by-step procedures (17 digital design & UI/UX, 4 photo, video, colour & motion, 12 front-end & mobile, 18 software lifecycle) with tested templates and references |
 | **Reference Library** | [`docs/DESIGN-REFERENCES.md`](docs/DESIGN-REFERENCES.md) | When needed | About 470 curated, link-checked sources in 27 sections: standards, accessibility, UX, UI, design systems, typography, colour, imagery, branding and print, motion, data viz, tools, AI workflows, HTML/CSS/JS, frameworks, browser support, testing, performance, security, SEO, i18n, ethics and law, courses, books, communities, inspiration, photo, video, colour and motion production |
 | **Tested Templates** | Various under `.agents/skills/` | On demand / in CI | Runnable token pipelines, Figma variables sync, accessible static site with security headers, axe-core scanner, browser chaos experiments, web video and image pipeline, Node.js & Python backend services, front-end CI, Lighthouse CI budgets, GitHub Pages deploy |
 | **Tools Catalog** | [`docs/TOOLKIT.md`](docs/TOOLKIT.md) | When needed | 350+ commonly used tools, libraries, platforms and services by phase, with official links, plus the rule for adopting any tool that is not listed |
@@ -155,7 +155,7 @@ Procedures covering production web and mobile implementation, modern frameworks,
 | **QA** | [frontend-testing-and-visual-qa](.agents/skills/frontend-testing-and-visual-qa/SKILL.md) | Component testing (Testing Library), end-to-end testing (Playwright), visual regression snapshots, cross-browser and real-device QA matrices |
 | **Review** | [design-critique-and-review](.agents/skills/design-critique-and-review/SKILL.md) | Heuristic evaluations, visual hierarchy critique, design system token compliance, accessibility and UX writing passes with severity-ranked findings |
 
-### 4. Software Lifecycle Skills (17 Skills: 10 Inherited from Projects 23)
+### 4. Software Lifecycle Skills (18 Skills: 11 Inherited from Projects 23)
 
 Complete software engineering lifecycle foundation ensuring bulletproof tooling, security, and automated delivery:
 
@@ -168,7 +168,7 @@ Complete software engineering lifecycle foundation ensuring bulletproof tooling,
 | **Debug** | [systematic-debugging](.agents/skills/systematic-debugging/SKILL.md) | Root cause isolation, a procedure for correcting the agent's own reasoning when a fix fails or the user says it is wrong, `git bisect` recipes, profilers, memory leak detection, production incident response, and a browser debugging reference (hydration, CORS, layout, deploy-only bugs) |
 | **Plan for others** | [improve-plans](.agents/skills/improve-plans/SKILL.md) | Read-only audit that ends in self-contained handoff plans (adapted from shadcn/improve, MIT), a drift check and a tested plan checker (13 tests) |
 | **Review** | [rigorous-code-audit](.agents/skills/rigorous-code-audit/SKILL.md) | Toolchain verification, OWASP Top 10 checklist, and severity-ranked audit findings |
-| **AI review** | [coderabbit-review](.agents/skills/coderabbit-review/SKILL.md) | CodeRabbit CLI reviews in agent mode with the outcome classified by a tested script (skipped, failed or truncated runs are never called clean), severities kept, every finding verified, at most three review runs per change set; pull request thread fixes with per-fix approval; a schema-validated `.coderabbit.yaml` with accessibility, token and CSP path instructions (adapted from [coderabbitai/skills](https://github.com/coderabbitai/skills) and [coderabbitai/antigravity-plugin](https://github.com/coderabbitai/antigravity-plugin)) |
+| **AI review** | [coderabbit-review](.agents/skills/coderabbit-review/SKILL.md) | CodeRabbit CLI reviews in agent mode with the outcome classified by a tested script (skipped, failed or truncated runs are never called clean), severities kept, every finding verified, at most three review runs per change set; pull request thread fixes with per-fix approval; a schema-validated `.coderabbit.yaml` with accessibility, token and CSP path instructions (adapted from [coderabbitai/skills](https://github.com/coderabbitai/skills) and `coderabbitai/antigravity-plugin` (repository no longer reachable on 2026-12-23)) |
 | **Deliver** | [agent-delivery-loop](.agents/skills/agent-delivery-loop/SKILL.md) | Work beyond one session: the phase loop with planning files adapted from [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core), and the unattended story loop adapted from [snarktank/ralph](https://github.com/snarktank/ralph) with a tested stories checker (UI stories need a browser and axe check) and a loop runner that stops on failed checks and never bypasses permissions |
 | **Isolate** | [git-worktrees](.agents/skills/git-worktrees/SKILL.md) | One worktree per parallel or unattended task with plain Git, a tested helper, [git-worktree-runner](https://github.com/coderabbitai/git-worktree-runner) or Claude Code `--worktree`; separate dev-server ports, no copied secrets |
 | **Inspect artifacts** | [reverse-engineering](.agents/skills/reverse-engineering/SKILL.md) | Release-build audits of your own bundles, APK/IPA and Electron apps with a tested zero-dependency auditor (secrets, keys, `.env`, source maps, databases, internal URLs; 7 tests), and authorized artifact analysis adapted from [morluto/rea](https://github.com/morluto/rea): written scope, static before runtime, evidence ledger, EU and US legal limits. Another product's design is studied as a user, never extracted from its bundle |
@@ -176,6 +176,7 @@ Complete software engineering lifecycle foundation ensuring bulletproof tooling,
 | **Secure** | [security-hardening](.agents/skills/security-hardening/SKILL.md) | Threat modelling, OWASP ASVS 5.0, secret rotation, SAST, dependency audits, container scanning, and SBOM generation |
 | **Audit** | [security-vulnerability-audit](.agents/skills/security-vulnerability-audit/SKILL.md) | Evidence-first vulnerability audits adapted from Cloudflare's security-audit skill (MIT): guidance or full mode, sandboxed local evidence only, a six-part finding contract, confirmed / needs-validation / rejected verdicts, independent verification, impact-based severity, coverage ledger, and front-end attack classes (DOM XSS, prototype pollution, postMessage, CORS, service workers, XS-Leaks, clickjacking, OAuth, CI, AI and MCP) |
 | **Document** | [project-documentation](.agents/skills/project-documentation/SKILL.md) | The complete `docs/` set (23 required documents from PRD to deployment, including accessibility, performance, privacy and a glossary, plus optional analytics, i18n, SEO and runbook documents) with owners, review dates and statuses, 27 templates, and a **tested checker** that fails on missing documents, empty sections, leftover template text, stale reviews and broken links |
+| **Learn** | [learning-coach](.agents/skills/learning-coach/SKILL.md) | Study plans, short courses, graded accessibility/HTML practice exercises (`broken-page`, 10 tests), project ideas, hint-based review, portfolio and interview prep |
 | **Automate** | [ci-cd-pipeline](.agents/skills/ci-cd-pipeline/SKILL.md) | GitHub Actions workflows pinned to commit SHAs, least-privilege token permissions, Dependabot with cooldown timers, plus front-end CI, Lighthouse CI budgets and a GitHub Pages deploy workflow |
 | **Ship** | [deploy-and-release](.agents/skills/deploy-and-release/SKILL.md) | Production launch checklists, zero-downtime deployments, canary/blue-green rollouts, observability, and rollback plans |
 
@@ -292,6 +293,7 @@ Detailed architectural and procedural documentation is available in `docs/`:
 - [Design and Front-End Reference Library](docs/DESIGN-REFERENCES.md): Over 470 curated, link-checked sources covering standards, tools, frameworks, and typography.
 - [Tools Catalog](docs/TOOLKIT.md): 350+ tools, libraries, platforms and services by phase, with official links.
 - [Prompt Library](docs/PROMPT-LIBRARY.md): Ready-to-use prompts for each scenario, with notes per AI tool.
+- [Learning Paths](docs/LEARNING-PATHS.md): What to learn for each design and front-end role, in which order, with official sources and a project that proves it.
 - [Engineering Concepts Map](docs/ENGINEERING-CONCEPTS.md): SWEBOK V4.0's 18 knowledge areas, the ISO/IEC 25010:2023 quality model, design principles, architecture, delivery (DORA), testing, SRE and chaos engineering, security, human-centred, sustainability and AI-assisted engineering, each mapped to the rule or skill that applies it.
 - [Anti-Hallucination Playbook](docs/ANTI-HALLUCINATION-PLAYBOOK.md): Common AI design and front-end failure modes and how verification catches them.
 - [Contributing Guidelines](docs/CONTRIBUTING.md): Quality checklist for authoring new design rules, skills, templates, and references.

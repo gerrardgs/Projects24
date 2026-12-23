@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Untitled</title>
+<style>
+:root { --bg: #ffffff; --text: #9a9a9a; --accent: #ffd54a; --on-accent: #ffffff; }
+body { background: var(--bg); color: var(--text); font: 13px/1.2 system-ui, sans-serif; margin: 24px; }
+.button { background: var(--accent); color: var(--on-accent); padding: 4px 8px; display: inline-block; }
+*:focus { outline: none; }
+.hero { animation: float 2s infinite; }
+@keyframes float { 50% { transform: translateY(-12px); } }
+</style>
+</head>
+<body>
+<div class="top">Kampung Tool Library</div>
+<h1>Borrow a tool today</h1>
+<h4>How it works</h4>
+<img class="hero" src="drill.svg">
+<p>We lend drills, ladders and more to neighbours. For the rules, <a href="rules.html">click here</a>.</p>
+<form>
+<input type="text" placeholder="Name">
+<input type="text" placeholder="Phone">
+<div class="button" onclick="send()">OK</div>
+</form>
+</body>
+</html>
