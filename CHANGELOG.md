@@ -2,6 +2,25 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.26.0: automating creative software (2026-12-24)
+
+The repository owner asked to add [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) (Apache-2.0, read at commit `34f5195`). Its method for operating GUI software was adapted for design and media work in our own words. Nothing from it is installed, run or copied.
+
+### Added
+
+- **Skill `creative-tool-automation`**: when to automate, running the real application, effects lost at render time, frame-exact time, proving an export, honest previews, and batch commands with sources for nine programs.
+- **`verify-output.mjs`**: checks that exported images, video, audio, documents and 3D files match their extension and are complete, and finds blank PNG renders.
+- **`timecode.mjs`**: exact conversion between frames, milliseconds, and drop-frame and non-drop timecode. Both tools are covered by 11 tests.
+- **CLI-Anything review** (`references/cli-anything.md`): adopted, corrected and left out. Two statements in its media guides did not hold when tested.
+
+### Changed
+
+- The video, photo and MCP skills, the MCP catalogue, the toolkit and the manual lead to the new skill.
+
+### Not included
+
+- `cli-hub`, the plugin, the online catalogue and the bulk "matrices": usage data is sent by default, install commands come from a downloaded list and are mostly not pinned, and the catalogue changes by itself.
+
 ## 1.25.1: connecting the guides, courses and project ideas (2026-12-23)
 
 The previous release added guides and the `learning-coach` skill, but not every file was connected.

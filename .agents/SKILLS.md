@@ -17,6 +17,7 @@ Every skill in this specification, with when to use it. Tools that support Agent
 | Media | [video-editing-and-post-production](skills/video-editing-and-post-production/SKILL.md) | Editing, sound and loudness, captions, codecs, exports, video on the web |
 | Media | [color-grading-and-color-management](skills/color-grading-and-color-management/SKILL.md) | Grading, ACES and OCIO, LUTs, scopes, SDR and HDR deliverables, calibration |
 | Media | [photo-editing-and-retouching](skills/photo-editing-and-retouching/SKILL.md) | RAW, retouching, compositing, metadata, Content Credentials, disclosure laws |
+| Media | [creative-tool-automation](skills/creative-tool-automation/SKILL.md) | Batch and headless use of creative software by scripts and agents, lost effects, timecode, verifying exports |
 | System | [design-system-and-tokens](skills/design-system-and-tokens/SKILL.md) | Design tokens, themes, component libraries, Storybook, governance |
 | Handoff | [design-to-code-handoff](skills/design-to-code-handoff/SKILL.md) | Figma/Penpot or screenshot to code; developer handoff specs |
 | Handoff | [ai-design-and-artifacts](skills/ai-design-and-artifacts/SKILL.md) | Claude Design, `/design`, `/design-sync`, AI-generated designs and decks to production |

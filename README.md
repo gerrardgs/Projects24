@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Format: Agent Skills](https://img.shields.io/badge/Format-Agent%20Skills-blue.svg)](https://agentskills.io/specification)
 [![Validate](https://github.com/gerrardgs/Projects24/actions/workflows/validate.yml/badge.svg)](https://github.com/gerrardgs/Projects24/actions/workflows/validate.yml)
-[![Skills: 51](https://img.shields.io/badge/Skills-51%20Verified-success.svg)](.agents/skills/)
+[![Skills: 52](https://img.shields.io/badge/Skills-52%20Verified-success.svg)](.agents/skills/)
 [![Rules: 21](https://img.shields.io/badge/Rules-21%20Core-blueviolet.svg)](.agents/rules/)
 [![Design References: 470+](https://img.shields.io/badge/Design%20References-470%2B%20Curated-indigo.svg)](docs/DESIGN-REFERENCES.md)
 [![Accessibility: WCAG 2.2 AA](https://img.shields.io/badge/A11y-WCAG%202.2%20AA-brightgreen.svg)](.agents/rules/10-accessibility.md)
@@ -41,7 +41,7 @@ Most AI coding assistants struggle with visual design and front-end engineering:
 3. **Interactive Completeness & Micro-Interactions**:
    Static design mockups only show the happy path. Projects 24 forces AI agents to design and implement every user interface state (default, hover, focus-visible, active, disabled, loading, skeleton, error, and empty), responsive viewports across mobile/tablet/desktop, purposeful micro-interactions (View Transitions, scroll-driven animations as progressive enhancement, GSAP/Motion, reduced-motion preferences), and Core Web Vitals performance budgets (LCP ≤ 2.5s, INP ≤ 200ms, CLS ≤ 0.1).
 4. **Complete Design-to-Code Lifecycle Mastery**:
-   51 modular skills and 21 normative rules that cover every phase: from UX research, wireframing, high-fidelity UI design, digital graphic assets (SVG, vector, social, print prep), and photo, video, colour grading and motion graphics production, to design-to-code handoff, modern framework engineering, mobile platforms, automated visual QA, and production release inherited from Projects 23.
+   52 modular skills and 21 normative rules that cover every phase: from UX research, wireframing, high-fidelity UI design, digital graphic assets (SVG, vector, social, print prep), and photo, video, colour grading and motion graphics production, to design-to-code handoff, modern framework engineering, mobile platforms, automated visual QA, and production release inherited from Projects 23.
 
 ---
 
@@ -59,9 +59,9 @@ Projects 24 Architecture: Digital Design & Front-End Engineering
        v (links to)                                      v (links to)
   +-----------------------------------+             +-----------------------------------+
   | Rules (.agents/rules/)            |             | Skills (.agents/skills/)          |
-  | 21 normative rules:               |             | 51 on-demand step-by-step guides: |
+  | 21 normative rules:               |             | 52 on-demand step-by-step guides: |
   | - 7 Always-On (core, clean code,  |             | - 17 Digital Design & UI/UX Skills|
-  |   verification, security, design  |             | - 4 Photo, Video, Colour & Motion |
+  |   verification, security, design  |             | - 5 Photo, Video, Colour & Motion |
   |   principles, a11y, clean exec.)  |             | - 12 Front-End & Mobile Skills    |
   | - 14 On-Demand (dependencies,     |             | - 18 Software Lifecycle Skills    |
   |   errors, testing, git workflow,  |             | + 8 Verified runnable templates   |
@@ -87,7 +87,7 @@ Projects 24 Architecture: Digital Design & Front-End Engineering
 | :--- | :--- | :--- | :--- |
 | **Core** | [`AGENTS.md`](AGENTS.md) | Always | Priorities, non-negotiables, design-to-code workflow, rules index and a pointer to the skills index ([`.agents/SKILLS.md`](.agents/SKILLS.md)), operating conditions, definition of done (about 143 lines) |
 | **Rules** | [`.agents/rules/`](.agents/rules/) | Always (7) or when relevant (14) | Core principles, clean code, verification, security, **design principles, accessibility (WCAG 2.2 AA), clean execution**, dependencies, error handling, testing, Git workflow, **front-end code, web performance, visual assets & licensing, UX writing & ethics, project documentation**, text hygiene and provenance, agentic delivery and AI review, reverse engineering, secret scanning, design intelligence and sourced UI |
-| **Skills** | [`.agents/skills/`](.agents/skills/) | When task matches | 51 step-by-step procedures (17 digital design & UI/UX, 4 photo, video, colour & motion, 12 front-end & mobile, 18 software lifecycle) with tested templates and references |
+| **Skills** | [`.agents/skills/`](.agents/skills/) | When task matches | 52 step-by-step procedures (17 digital design & UI/UX, 5 photo, video, colour & motion, 12 front-end & mobile, 18 software lifecycle) with tested templates and references |
 | **Reference Library** | [`docs/DESIGN-REFERENCES.md`](docs/DESIGN-REFERENCES.md) | When needed | About 470 curated, link-checked sources in 27 sections: standards, accessibility, UX, UI, design systems, typography, colour, imagery, branding and print, motion, data viz, tools, AI workflows, HTML/CSS/JS, frameworks, browser support, testing, performance, security, SEO, i18n, ethics and law, courses, books, communities, inspiration, photo, video, colour and motion production |
 | **Tested Templates** | Various under `.agents/skills/` | On demand / in CI | Runnable token pipelines, Figma variables sync, accessible static site with security headers, axe-core scanner, browser chaos experiments, web video and image pipeline, Node.js & Python backend services, front-end CI, Lighthouse CI budgets, GitHub Pages deploy |
 | **Tools Catalog** | [`docs/TOOLKIT.md`](docs/TOOLKIT.md) | When needed | 350+ commonly used tools, libraries, platforms and services by phase, with official links, plus the rule for adopting any tool that is not listed |
@@ -125,7 +125,7 @@ Step-by-step procedures covering visual research, prototyping, design systems, v
 | **AI Design** | [ai-design-and-artifacts](.agents/skills/ai-design-and-artifacts/SKILL.md) | Claude Design and artifacts: design system first (`/design-sync`), briefs and iteration, review of AI-generated designs (tokens, measured contrast, licences), handoff with the bundle or `/design` **without overwriting existing code**, safe sharing |
 | **Handoff** | [figma-integration](.agents/skills/figma-integration/SKILL.md) | Figma file preparation, MCP server tools and rate limits, Code Connect, **tested Figma variables → DTCG tokens sync**, plugins/codegen, token security, Penpot MCP |
 
-### 2. Photo, Video, Colour & Motion Production Skills (4 Skills)
+### 2. Photo, Video, Colour & Motion Production Skills (5 Skills)
 
 Procedures for media production, from the first storyboard to the final file on a website, broadcast or social platform:
 
@@ -135,6 +135,7 @@ Procedures for media production, from the first storyboard to the final file on 
 | **Video** | [video-editing-and-post-production](.agents/skills/video-editing-and-post-production/SKILL.md) | Ingest to archive workflow, editing craft, loudness (EBU R 128, ATSC A/85, AES TD1004, platforms), captions and audio description, codecs, HLS and DASH, **tested FFmpeg and sharp web media pipeline** |
 | **Colour** | [color-grading-and-color-management](.agents/skills/color-grading-and-color-management/SKILL.md) | ACES 2.0 and OpenColorIO 2.6, log formats, LUTs and CDLs, scopes, correction then grading, SDR (BT.709, BT.1886) and HDR (BT.2100 PQ and HLG) deliverables, calibration, colour on the web |
 | **Photo** | [photo-editing-and-retouching](.agents/skills/photo-editing-and-retouching/SKILL.md) | RAW and non-destructive workflow, retouching craft, honest-retouching and AI disclosure laws (EU AI Act Art. 50, France, Norway, UK ASA), metadata and GPS removal, Content Credentials (C2PA 2.4), export for web and print |
+| **Automate** | [creative-tool-automation](.agents/skills/creative-tool-automation/SKILL.md) | Blender, GIMP, Inkscape, Krita, LibreOffice, MLT, FFmpeg, Audacity and OBS without their windows; effects lost at render time; **tested export verifier and frame-exact timecode** (11 tests); method adapted from [CLI-Anything](https://github.com/HKUDS/CLI-Anything) (Apache-2.0) |
 
 ### 3. Front-End & Mobile Engineering Skills (12 Skills)
 

@@ -34,7 +34,7 @@ Follow [13-visual-assets-and-licensing](../../rules/13-visual-assets-and-licensi
 - **Product**: accurate colour (shoot a colour chart such as a ColorChecker and build a profile), clean edges, consistent backgrounds and shadows across a catalogue, true-to-life proportions. Product images must show the product as it is ([14-ux-writing-and-ethics](../../rules/14-ux-writing-and-ethics.md)); advertising rules forbid exaggerating a product's effect.
 - **Compositing**: match perspective, lens, light direction and colour, grain and depth of field; use luminosity and colour matching, and paint shadows that belong. Label composites in editorial contexts.
 - **Background removal and selection**: AI subject selection is a start; refine hair and edges, and check the result on light and dark backgrounds.
-- **Batch work**: presets and synchronised settings for consistency; actions, scripts or the command line (sharp, libvips, ImageMagick) for repetitive exports, run on copies.
+- **Batch work**: presets and synchronised settings for consistency; actions, scripts or the command line (sharp, libvips, ImageMagick) for repetitive exports, run on copies. Verify the exports with [creative-tool-automation](../creative-tool-automation/SKILL.md) section 5.
 
 ## 4. Honest retouching, AI and disclosure
 

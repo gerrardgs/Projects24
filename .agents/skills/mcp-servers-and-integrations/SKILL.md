@@ -14,6 +14,7 @@ An MCP server gives an agent tools, data and actions in another system. Every se
 
 - Use a server when it gives the agent something it cannot get safely otherwise: structured design data (Figma, Penpot), a real browser (Playwright, Chrome DevTools), your component documentation (Storybook), or an account you would otherwise click through (hosting, CMS, issue tracker).
 - Prefer what already exists in the session: a CLI the project already uses (`gh`, `vercel`, `netlify`, `psql`), the repository's own scripts, or a read-only export. Each connected server adds its tool descriptions to the model's context and adds attack surface.
+- Desktop creative software often needs no server: its batch mode is enough ([creative-tool-automation](../creative-tool-automation/SKILL.md)).
 - Connect only for the task and disconnect what you no longer use.
 
 ## 2. Find and vet a server
